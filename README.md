@@ -1,180 +1,152 @@
 <p align="center">
-  <img src="assets/banner-v2.svg" alt="Diego Pérez, AI Engineer" width="100%">
+  <img src="assets/banner-v2.svg" alt="Diego Pérez — AI Engineer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/diego-perez-garcia"><img src="https://img.shields.io/badge/LinkedIn-diego--perez--garcia-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:diegoperezgarc@gmail.com"><img src="https://img.shields.io/badge/Email-diegoperezgarc%40gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Based%20in-Madrid-555?logo=googlemaps&logoColor=white" alt="Madrid">
+  <a href="https://www.linkedin.com/in/diego-perez-garcia">LinkedIn</a> ·
+  <a href="mailto:diegoperezgarc@gmail.com">Email</a> ·
+  <a href="https://github.com/diegoperezg7?tab=repositories">Repositories</a>
 </p>
 
-## 👋 About me
+## Applied AI engineering
 
-I'm an **AI Engineer** who designs, builds and ships AI-powered products end to end: requirements, architecture, LLM integration, evaluation and deployment.
+I'm an **AI Engineer at BeAI Now**, building client-facing AI systems from discovery and architecture through implementation, evaluation and production delivery.
 
-- 💼 **Now:** AI Engineer at BeAI Now, owning client-facing AI applications: full-stack products, multi-agent LLM workflows, document AI and production delivery.
-- 🛡️ **Before:** cybersecurity support (IndraMind). Higher Technician in Computer Network Systems Management (ASIR).
-- 🧭 **How I build:** AI where it measurably helps, deterministic logic everywhere else, and real users as the bar. Not demos that only work in a notebook.
+- **Build:** Python, TypeScript, FastAPI, React, PostgreSQL, RAG, document AI and tool-using agents.
+- **Evaluate:** retrieval metrics, tool-call tests, prompt regressions, latency and cost.
+- **Deploy:** Docker, Linux, Azure and CI/CD, with deterministic logic and human approvals when they matter.
 
----
+I come from a cybersecurity and systems administration background. My focus is making AI useful, measurable and dependable beyond a demo.
 
-## 🚀 Featured projects
+## Selected work
 
-### <a href="https://github.com/diegoperezg7/rentia-case-study"><img src="https://raw.githubusercontent.com/diegoperezg7/rentia-case-study/main/assets/logo-light.png" height="40" alt="RentIA"></a> &nbsp;![In production](https://img.shields.io/badge/status-in%20production-16a34a)
-**Rental management for Spanish landlords, running in production with real users.**
-
-<a href="https://github.com/diegoperezg7/rentia-case-study"><img src="https://raw.githubusercontent.com/diegoperezg7/rentia-case-study/main/docs/screenshots/dashboard.png" alt="RentIA dashboard" width="100%"></a>
-
-LAU contracts, IPC/IRAV rent updates, receipts, passed-on bills, expenses, IRPF (Modelo 100) and document OCR, with AI on local models. Self-hosted with CI/CD and used every month.
-
-> **Why I built it:** the paperwork around a few rental properties is tedious and error-prone, and existing tools are either generic or send your documents to someone else's cloud. *Code is private; the case study covers product, architecture and decisions.*
-
-`FastAPI` `React` `PostgreSQL` `Ollama` `OCR` `Docker`
-
-<br>
-
-### <img src="https://raw.githubusercontent.com/diegoperezg7/ramify/main/docs/logo.png" height="28" align="top" alt=""> [Ramify](https://github.com/diegoperezg7/ramify)
-**See and control every AI coding agent on your machine, each on its own branch.**
-
-<a href="https://github.com/diegoperezg7/ramify"><img src="https://raw.githubusercontent.com/diegoperezg7/ramify/main/docs/screenshots/app-control-light.png" alt="Ramify control center" width="100%"></a>
-
-Claude Code, Codex, Gemini, Copilot, Cursor and 35 more can work on the same project at once without overwriting each other: each agent gets its own worktree with ports and dependencies set up, Ramify detects them with no per-tool setup, shows who is doing what, and merges finished work in one click, explaining conflicts instead of breaking anything. Desktop app for macOS and Windows, CLI, VS Code extension and Claude Code plugin; local-first, no telemetry.
-
-> **Why:** running agents in parallel is fast until they step on each other; this is the workflow I use every day.
-
-`TypeScript` `Electron` `Git worktrees` `Agents` `VS Code`
-
-<br>
-
-### <img src="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/logo.svg" height="28" align="top" alt=""> [ragcompass](https://github.com/diegoperezg7/ragcompass)
-**Point it at your documents and get a benchmarked RAG configuration.**
-
-<a href="https://github.com/diegoperezg7/ragcompass"><img src="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/web-report-light.png" alt="ragcompass report" width="100%"></a>
-
-<p>
-  <a href="https://github.com/diegoperezg7/ragcompass"><img src="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/web-explorer-light.png" alt="Chunk explorer A/B" width="32%"></a>
-  <a href="https://github.com/diegoperezg7/ragcompass"><img src="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/web-bench-light.png" alt="Retrieval benchmark" width="32%"></a>
-  <a href="https://github.com/diegoperezg7/ragcompass"><img src="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/web-projection-light.png" alt="Embedding map" width="32%"></a>
-</p>
-
-Every recommendation comes with its reason and its evidence: parser per format (OCR and vision for scans), chunking measured on your own files, a retrieval benchmark (BM25, dense, hybrid) with confidence intervals, top-k, index size and cost, plus ready-to-paste LangChain, LlamaIndex and Haystack code. CLI, web app, API and MCP server.
-
-> **Why:** "how should I configure this RAG?" is usually answered by guesswork.
-
-`Python` `FastAPI` `React` `RAG` `MCP` `Embeddings`
-
-<br>
+A selection of public projects and case studies. Click any original screenshot to explore the project.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/diegoperezg7/mcp-guard/main/docs/assets/logo.svg" height="28" align="top" alt=""> [mcp-guard](https://github.com/diegoperezg7/mcp-guard)
-**Security scanner for MCP servers and AI agents, built for CI.**
-
-<a href="https://github.com/diegoperezg7/mcp-guard"><img src="https://raw.githubusercontent.com/diegoperezg7/mcp-guard/main/docs/assets/report.png" alt="mcp-guard report"></a>
-
-24 rules for tool poisoning (hidden instructions, invisible Unicode, homoglyphs), tool shadowing, excessive permissions, leaked secrets and unsafe transports, plus an opt-in probe for indirect prompt injection. SARIF output for GitHub code scanning and a `--fail-on` gate, hardened against hostile servers. Published on the [GitHub Marketplace](https://github.com/marketplace/actions/mcp-guard-mcp-security-scan): `uses: diegoperezg7/mcp-guard@v1`.
-
-> **Why:** agents are only as safe as the tools they are given, and MCP makes those tools easy to add.
-
-`TypeScript` `MCP` `AppSec` `SARIF` `GitHub Action`
-
+<h3><a href="https://github.com/diegoperezg7/rentia-case-study"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/rentia-case-study/main/assets/logo-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/rentia-case-study/main/assets/logo-light.png" alt="RentIA" height="34"></picture></a></h3>
+<p><strong>Production · public case study</strong></p>
+<p><a href="https://github.com/diegoperezg7/rentia-case-study"><img src="https://raw.githubusercontent.com/diegoperezg7/rentia-case-study/main/docs/screenshots/dashboard.png" alt="RentIA demo screenshot" width="100%"></a></p>
+<p>Rental operations with local document AI, OCR, field validation and human approval. Deterministic calculations, self-hosted delivery and CI/CD. Source private; architecture and evidence public.</p>
+<p><em>Python · FastAPI · PostgreSQL/pgvector · Ollama · Docker</em></p>
+<p><a href="https://github.com/diegoperezg7/rentia-case-study">Read the case study →</a></p>
 </td>
 <td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/diegoperezg7/evalsmith-mcp/main/docs/assets/logo.svg" height="28" align="top" alt=""> [evalsmith-mcp](https://github.com/diegoperezg7/evalsmith-mcp)
-**Evaluate agent tool calls, prompt changes and retrieval, and fail CI when quality drops.**
-
-<a href="https://github.com/diegoperezg7/evalsmith-mcp"><img src="https://raw.githubusercontent.com/diegoperezg7/evalsmith-mcp/main/docs/assets/cli.png" alt="evalsmith CLI run"></a>
-
-**MCP server and CLI** with deterministic metrics: recall@k, MRR and nDCG for retrieval, strict or lax tool-call matching for agents, and golden-set checks for prompts. JUnit and SARIF-friendly reports, no paid keys.
-
-> **Why:** ragcompass recommends a configuration; evalsmith proves whether it holds up.
-
-`TypeScript` `MCP` `Evaluation` `CI`
-
+<h3><a href="https://github.com/diegoperezg7/ramify"><img src="https://raw.githubusercontent.com/diegoperezg7/ramify/main/docs/logo.png" alt="Ramify logo" width="34" height="34">&nbsp; Ramify</a></h3>
+<p><strong>Agent infrastructure · MIT</strong></p>
+<p><a href="https://github.com/diegoperezg7/ramify"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/ramify/main/docs/screenshots/app-control-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/ramify/main/docs/screenshots/app-control-light.png" alt="Ramify demo screenshot" width="100%"></picture></a></p>
+<p>Parallel coding agents isolated in Git worktrees. Desktop, CLI and editor integrations coordinate sessions, changes and merges without overwriting each other.</p>
+<p><em>TypeScript · Electron · Git · Agents</em></p>
+<p><a href="https://github.com/diegoperezg7/ramify/blob/main/docs/ramify-demo.mp4">Watch the demo →</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/diegoperezg7/lora-vs-prompt/main/docs/assets/icon.svg" height="28" align="top" alt=""> [lora-vs-prompt](https://github.com/diegoperezg7/lora-vs-prompt)
-**When is fine-tuning worth it? A LoRA on a small model vs prompting, measured.**
-
-<a href="https://github.com/diegoperezg7/lora-vs-prompt"><img src="https://raw.githubusercontent.com/diegoperezg7/lora-vs-prompt/main/docs/figures/quality-vs-latency-light.png" alt="Exact match vs latency"></a>
-
-Fully local study on Spanish rental-expense documents: a 1.5B model with LoRA doubles its own prompted accuracy (54.7% vs 26.7%), matches a model twice its size at 4x lower latency, and wins category classification by 19 to 35 points. Unseen layouts, a hard split with heavy OCR, paired bootstrap intervals, and an honest look at template memorisation.
-
-> **Why:** "should we fine-tune?" deserves numbers, not opinions.
-
-`Python` `MLX` `LoRA` `Qwen2.5` `Evaluation`
-
+<h3><a href="https://github.com/diegoperezg7/evalsmith-mcp"><img src="https://raw.githubusercontent.com/diegoperezg7/evalsmith-mcp/main/docs/assets/logo.svg" alt="Evalsmith MCP logo" width="34" height="34">&nbsp; Evalsmith MCP</a></h3>
+<p><strong>Evaluation · MIT</strong></p>
+<p><a href="https://github.com/diegoperezg7/evalsmith-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/evalsmith-mcp/main/docs/assets/report-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/evalsmith-mcp/main/docs/assets/report.png" alt="Evalsmith MCP demo screenshot" width="100%"></picture></a></p>
+<p>Deterministic regression gates for retrieval, tool-call trajectories and prompt golden sets. MCP, CLI and GitHub Actions; works without paid API keys for deterministic checks. The demo deliberately shows a caught prompt regression.</p>
+<p><em>TypeScript · MCP · CI · Evals</em></p>
+<p><a href="https://github.com/diegoperezg7/evalsmith-mcp">See the metrics and usage →</a></p>
 </td>
 <td width="50%" valign="top">
-
-### <a href="https://github.com/diegoperezg7/docbench"><img src="https://raw.githubusercontent.com/diegoperezg7/docbench/main/docs/assets/logo-light.svg" height="34" alt="docbench"></a>
-**Open benchmark for document extraction in Spanish and English: OCR + LLM vs vision models.**
-
-<a href="https://github.com/diegoperezg7/docbench"><img src="https://raw.githubusercontent.com/diegoperezg7/docbench/main/docs/assets/samples-degradations.png" alt="Synthetic documents and degradations"></a>
-
-Synthetic, reproducible ES/EN dataset of invoices, utility bills, leases, rent receipts, store receipts and clearly fictitious IDs, from clean PDFs to bad scans and phone photos. Field-level accuracy, latency and memory for local pipelines: a vision model leads at 84.1% (91.1% in English), ahead of Tesseract + LLM (64.6%) and rule baselines, and text LLMs are shown to invent values on bad scans.
-
-> **Why:** document AI is where most business automation starts, and it is rarely measured.
-
-`Python` `OCR` `Vision LLM` `MLX` `Benchmark` `ES/EN`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/diegoperezg7/visor/main/docs/images/icon.png" height="28" align="top" alt=""> [Visor](https://github.com/diegoperezg7/visor)
-**The MacBook notch turned into a useful place, including your AI agents.**
-
-<a href="https://github.com/diegoperezg7/visor"><img src="https://raw.githubusercontent.com/diegoperezg7/visor/main/docs/images/shelf.png" alt="Visor open under the notch"></a>
-
-Native macOS app: a file shelf, clipboard history, agenda and mail, music, call controls and live **AI coding agent status** with usage limits, all one hover away. Signed, notarized and auto-updating, used every day.
-
-> **Why:** the notch is wasted space, and checking on agents should not mean switching windows.
-
-`Swift` `SwiftUI` `AppKit` `Sparkle` `macOS`
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/diegoperezg7/signoff/main/apps/web/app/icon.svg" height="28" align="top" alt=""> [Signoff](https://github.com/diegoperezg7/signoff)
-**Prove what was agreed, built, verified and accepted, with governed AI agents.**
-
-<a href="https://github.com/diegoperezg7/signoff"><img src="https://raw.githubusercontent.com/diegoperezg7/signoff/main/docs/screenshots/07-agents-light.png" alt="Signoff agents panel"></a>
-
-Software delivery assurance: from the client agreement to a signed-off acceptance, with requirements, change control, verification and evidence. **8 governed AI agents** with finite plans, allow-listed tools, resumable runs and human approval for every write.
-
-> **Why:** most delivery disputes come from scope nobody can prove.
-
-`FastAPI` `Next.js` `PostgreSQL` `Redis` `Agents`
-
+<h3><a href="https://github.com/diegoperezg7/ragcompass"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/wordmark-dark.svg"><img src="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/wordmark-light.svg" alt="RAGCompass" height="34"></picture></a></h3>
+<p><strong>Retrieval engineering · proprietary license</strong></p>
+<p><a href="https://github.com/diegoperezg7/ragcompass"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/web-report-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/ragcompass/main/docs/assets/web-report-light.png" alt="RAGCompass demo screenshot" width="100%"></picture></a></p>
+<p>Data-driven RAG configuration: parser choice, chunking, BM25/dense/hybrid benchmarks and uncertainty estimates on the actual corpus.</p>
+<p><em>Python · FastAPI · React · RAG · MCP</em></p>
+<p><a href="https://github.com/diegoperezg7/ragcompass">Explore benchmark reports →</a></p>
 </td>
 </tr>
 </table>
 
----
+## Applied research & benchmarks
 
-## 🛠️ Tech stack
+Reproducible experiments, with their datasets, baselines, measurements and limitations. These are experimental results, not customer production metrics.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,swift,fastapi,react,nextjs,nodejs,postgres,supabase,redis,docker,githubactions,linux,bash&perline=14" alt="Tech stack icons">
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/diegoperezg7/docbench"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/docbench/main/docs/assets/logo-dark.svg"><img src="https://raw.githubusercontent.com/diegoperezg7/docbench/main/docs/assets/logo-light.svg" alt="Docbench" height="34"></picture></a></h3>
+<p><strong>Document AI benchmark</strong></p>
+<p><a href="https://github.com/diegoperezg7/docbench"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/docbench/main/results/charts/accuracy_vs_latency_dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/docbench/main/results/charts/accuracy_vs_latency_light.png" alt="Docbench published benchmark chart" width="100%"></picture></a></p>
+<p>192 synthetic ES/EN documents: four local extraction pipelines, measured field accuracy, latency and resource trade-offs. Vision pipeline: 84.1% field accuracy in the published test.</p>
+<p><em>Python · OCR · VLM · MLX · Benchmarking</em></p>
+<p><a href="https://github.com/diegoperezg7/docbench/blob/main/results/leaderboard.md">Read the leaderboard →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/diegoperezg7/lora-vs-prompt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/lora-vs-prompt/main/docs/assets/logo-dark.svg"><img src="https://raw.githubusercontent.com/diegoperezg7/lora-vs-prompt/main/docs/assets/logo-light.svg" alt="LoRA vs Prompt" height="34"></picture></a></h3>
+<p><strong>Fine-tuning experiment</strong></p>
+<p><a href="https://github.com/diegoperezg7/lora-vs-prompt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/lora-vs-prompt/main/docs/figures/quality-vs-latency-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/lora-vs-prompt/main/docs/figures/quality-vs-latency-light.png" alt="LoRA vs Prompt published benchmark chart" width="100%"></picture></a></p>
+<p>Local LoRA vs few-shot prompting on unseen synthetic rental-document layouts: 54.7% vs 26.7% exact match for the same 1.5B model in the reported held-out test.</p>
+<p><em>Python · MLX · LoRA · Qwen · Evaluation</em></p>
+<p><a href="https://github.com/diegoperezg7/lora-vs-prompt/blob/main/results/results.md">Read results and limitations →</a></p>
+</td>
+</tr>
+</table>
 
-| | |
-|---|---|
-| 🤖 **AI engineering** | AI agents (tool use, multi-agent orchestration, human-in-the-loop approvals), LLM application architecture, evals and guardrails, MCP, LangChain / LangGraph, RAG and document AI (OCR, vision), local models with Ollama |
-| 🧱 **Full-stack** | React, Next.js, FastAPI, Supabase / PostgreSQL, Docker |
-| ⚙️ **Ops** | CI/CD (GitHub Actions, Azure DevOps), self-hosted runners, Caddy, Cloudflare Tunnel, Tailscale |
-| 🗣️ **Languages** | Spanish (native) · English (C1) · French (learning) |
+## Product engineering & agent reliability
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/diegoperezg7/signoff"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/signoff/main/apps/web/public/brand/signoff-lockup-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/signoff/main/apps/web/public/brand/signoff-lockup-light.png" alt="Signoff" height="34"></picture></a></h3>
+<p><strong>Governed AI workflows</strong></p>
+<p><a href="https://github.com/diegoperezg7/signoff"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/signoff/main/docs/screenshots/07-agents-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/signoff/main/docs/screenshots/07-agents-light.png" alt="Signoff demo screenshot" width="100%"></picture></a></p>
+<p>From customer requirements to verification and acceptance. Finite agent plans, permitted tools, resumable runs and human approval for writes.</p>
+<p><em>FastAPI · Next.js · PostgreSQL · Redis</em></p>
+<p><a href="https://github.com/diegoperezg7/signoff">Explore the workflow →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/diegoperezg7/keyfold"><img src="https://raw.githubusercontent.com/diegoperezg7/keyfold/main/docs/images/icon.png" alt="Keyfold logo" width="34" height="34">&nbsp; Keyfold</a></h3>
+<p><strong>Agent secrets · local-first</strong></p>
+<p><a href="https://github.com/diegoperezg7/keyfold"><img src="https://raw.githubusercontent.com/diegoperezg7/keyfold/main/docs/images/keys-window.png" alt="Keyfold demo screenshot" width="100%"></a></p>
+<p>A credential wallet with native OS storage and reference-based access for coding-agent workflows, injecting values at runtime instead of pasting them into prompts.</p>
+<p><em>Rust · Tauri · MCP · Native credential stores</em></p>
+<p><a href="https://github.com/diegoperezg7/keyfold#security">Read the security model →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/diegoperezg7/mcp-guard-scan"><img src="https://raw.githubusercontent.com/diegoperezg7/mcp-guard-scan/main/docs/assets/logo.svg" alt="MCP Guard Scan logo" width="34" height="34">&nbsp; MCP Guard Scan</a></h3>
+<p><strong>Defensive MCP security</strong></p>
+<p><a href="https://github.com/diegoperezg7/mcp-guard-scan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegoperezg7/mcp-guard-scan/main/docs/assets/report-dark.png"><img src="https://raw.githubusercontent.com/diegoperezg7/mcp-guard-scan/main/docs/assets/report.png" alt="MCP Guard Scan demo screenshot" width="100%"></picture></a></p>
+<p>Scans MCP tools for suspicious descriptions, permission risks and weak transports; generates reports and CI gates. The screenshot is a deliberately vulnerable sample.</p>
+<p><em>TypeScript · MCP · AppSec · SARIF</em></p>
+<p><a href="https://github.com/diegoperezg7/mcp-guard-scan">See the scanner →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/diegoperezg7/EstudIA"><img src="https://raw.githubusercontent.com/diegoperezg7/EstudIA/main/docs/screenshots/logo.png" alt="EstudIA logo" width="34" height="34">&nbsp; EstudIA</a></h3>
+<p><strong>Local speech and document AI</strong></p>
+<p><a href="https://github.com/diegoperezg7/EstudIA"><img src="https://raw.githubusercontent.com/diegoperezg7/EstudIA/main/docs/screenshots/resumen.png" alt="EstudIA demo screenshot" width="100%"></a></p>
+<p>Native macOS app capturing system audio, live transcription and cited summaries, with a searchable study workflow.</p>
+<p><em>Swift · SwiftUI · Local audio · LLMs</em></p>
+<p><a href="https://github.com/diegoperezg7/EstudIA">See the product →</a></p>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/diego-perez-garcia">LinkedIn</a> · <a href="mailto:diegoperezgarc@gmail.com">diegoperezgarc@gmail.com</a>
-</p>
+<details>
+<summary><strong>More engineering experiments</strong></summary>
+
+- [ParseArena](https://github.com/diegoperezg7/parsearena) — compare document parsers and downstream retrieval.
+- [CommitArena](https://github.com/diegoperezg7/commitarena) — evaluate models against historical bug fixes and tests.
+- [ToolBloat](https://github.com/diegoperezg7/toolbloat) — measure MCP tool definitions, token overhead and selection.
+- [MemArena](https://github.com/diegoperezg7/memarena) — benchmark memory layers on conversation datasets.
+- [RuleLab](https://github.com/diegoperezg7/rulelab) and [DoesItFire](https://github.com/diegoperezg7/doesitfire) — evaluate agent instructions and skill activation.
+- [Visor](https://github.com/diegoperezg7/visor) — native macOS interface for productivity and coding-agent status.
+
+</details>
+
+## Engineering toolkit
+
+| Area | Tools |
+| --- | --- |
+| AI & evaluation | LLM applications, RAG, MCP, LangChain/LangGraph, OCR, local models, evals and guardrails |
+| Backend & data | Python, FastAPI, TypeScript/Node.js, PostgreSQL, pgvector, Redis |
+| Product & clients | React, Next.js, Swift/SwiftUI; Rust/Tauri in personal projects |
+| Operations | Docker, Linux, Bash, Azure, Git and CI/CD |
+| Languages | Spanish (native) · English (advanced; B2 certificate) · French (learning) |
+
+<p align="center"><a href="https://www.linkedin.com/in/diego-perez-garcia">Connect on LinkedIn</a> · <a href="mailto:diegoperezgarc@gmail.com">Get in touch</a></p>
